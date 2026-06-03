@@ -1,0 +1,15 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<randomMaps displayName="AoM MapForge Generated Maps" imagepath="ui\ui map random 256x256" helpText="AoM MapForge generated maps" cannotReplace="">
+  <map>generated_map</map>
+  <map>TEST_MINIMAL</map>
+  <map>TEST_GOLD</map>
+  <map>TEST_FOREST</map>
+  <map>TEST_FOOD</map>
+  <map>TEST_SETTLEMENT</map>
+  <map>TEST_IMAGE_PLAYERS</map>
+  <map>TEST_IMAGE_WATER</map>
+  <map>TEST_IMAGE_FOREST</map>
+  <map>TEST_IMAGE_GOLD</map>
+  <map>TEST_IMAGE_FOOD</map>
+  <map>TEST_IMAGE_SETTLEMENT</map>
+</randomMaps>

@@ -1,0 +1,17 @@
+{
+  "overall": 0.987,
+  "scores": {
+    "contour_similarity": 1.0,
+    "water_similarity": 0.963,
+    "forest_similarity": 0.911,
+    "start_position_similarity": 1.0,
+    "resource_similarity": 0.99,
+    "chokepoint_similarity": 1.0,
+    "structure_waterway_count": 0.99,
+    "structure_bridge_count": 1.0,
+    "structure_chokepoint_count": 1.0,
+    "structure_symmetry": 1.0,
+    "structure_central_hub": 1.0
+  },
+  "notes": []
+}

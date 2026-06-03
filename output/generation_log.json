@@ -1,0 +1,48 @@
+{
+  "files": {
+    "json": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.json",
+    "xs": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs",
+    "preview": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_preview.png",
+    "validation_report": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\validation_report.html",
+    "similarity_report": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\similarity_report.html",
+    "accuracy_report": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\map_accuracy_report.html",
+    "comparison_preview": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_comparison.png",
+    "map_intent": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\map_intent.json",
+    "map_structure": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\map_structure.json",
+    "map_graph": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\map_graph.json",
+    "vector_map": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\vector_map.json",
+    "advanced_similarity": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\advanced_similarity.json",
+    "balance_engine": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\aom_balance_report.json",
+    "minimal_load_test": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\minimal_load_test.xs",
+    "safe_generated_map": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\safe_generated_map.xs",
+    "test_gold": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_GOLD.xs",
+    "test_forest": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOREST.xs",
+    "test_food": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOOD.xs",
+    "test_settlement": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_SETTLEMENT.xs",
+    "test_image_players": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_PLAYERS.xs",
+    "test_image_water": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_WATER.xs",
+    "test_image_forest": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOREST.xs",
+    "test_image_gold": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_GOLD.xs",
+    "test_image_food": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOOD.xs",
+    "test_image_settlement": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_SETTLEMENT.xs"
+  },
+  "vision": {
+    "vision_used": false,
+    "ocr_used": false,
+    "keywords": [],
+    "notes": [
+      "OPENAI_API_KEY가 없어 Vision API를 사용하지 않고 로컬 분석으로 자동 전환합니다.",
+      "이미지가 없어 OCR을 건너뛰고 로컬 분석으로 진행합니다."
+    ]
+  },
+  "contours": {},
+  "aom_locator": {
+    "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains",
+    "notes": [
+      "AoM:EE 설치 경로를 찾았습니다: E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains"
+    ]
+  },
+  "feedback_recommendations": [
+    "현재 설정을 유지하고 이미지 유사도 개선에 집중합니다."
+  ]
+}

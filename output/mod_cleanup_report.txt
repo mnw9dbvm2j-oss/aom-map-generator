@@ -1,0 +1,27 @@
+mods_root: E:\ststst\steamapps\common\Age of Mythology\mods
+nested_mods:
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods
+generated_map_files:
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\version1.0\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\version2.8\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\AoM_MapForge\rm2\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\AoM_MapForge\rm2\version1.0\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\AoM_MapForge\rm2\version2.8\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\rm2\AoM_MapForge\rm2\generated_map.xs
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\rm2\generated_map.xs
+randommaps_sets:
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\version2.8\randommaps.set
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\AoM_MapForge\rm2\version2.8\randommaps.set
+generated_map_registrations:
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\version2.8\randommaps.set
+- E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains\mods\AoM_MapForge\rm2\version2.8\randommaps.set
+test_minimal_registrations:
+- E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge\rm2\version2.8\randommaps.set
+active_mod_lines:
+- 1         "AoM_MapForge"                                                             2         Yes       0                       0                       0           0           
+recommendations:
+- mods 폴더 안에 다시 mods 폴더가 있습니다. 해당 중첩 모드는 백업 후 비활성화하거나 정리하세요.
+- generated_map.xs가 여러 위치에 있습니다. AoM_MapForge 단일 모드 경로만 남기는 것을 권장합니다.
+- generated_map 등록이 여러 randommaps.set에 있습니다. 활성 모드 우선순위 충돌 가능성이 있습니다.

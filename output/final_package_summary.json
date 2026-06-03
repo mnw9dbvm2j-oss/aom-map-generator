@@ -1,0 +1,6 @@
+{
+  "manual": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\manual_install\\AoM_MapForge",
+  "commands": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\install_commands.txt",
+  "registered_maps": "<?xml version = \"1.0\" encoding = \"UTF-8\"?>\n<randomMaps displayName=\"AoM MapForge Generated Maps\" imagepath=\"ui\\ui map random 256x256\" helpText=\"AoM MapForge generated maps\" cannotReplace=\"\">\n  <map>generated_map</map>\n  <map>TEST_MINIMAL</map>\n  <map>TEST_GOLD</map>\n  <map>TEST_FOREST</map>\n  <map>TEST_FOOD</map>\n  <map>TEST_SETTLEMENT</map>\n  <map>TEST_IMAGE_PLAYERS</map>\n  <map>TEST_IMAGE_WATER</map>\n  <map>TEST_IMAGE_FOREST</map>\n  <map>TEST_IMAGE_GOLD</map>\n  <map>TEST_IMAGE_FOOD</map>\n  <map>TEST_IMAGE_SETTLEMENT</map>\n</randomMaps>\n",
+  "xs_count": 12
+}

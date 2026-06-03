@@ -1,0 +1,74 @@
+{
+  "hand_drawn": {
+    "water_tolerance": 42,
+    "forest_tolerance": 45,
+    "mountain_tolerance": 38,
+    "road_tolerance": 40,
+    "gold_tolerance": 50,
+    "player_tolerance": 50,
+    "settlement_tolerance": 45,
+    "noise_removal": 35,
+    "min_area": 12,
+    "coordinate_correction": 45
+  },
+  "color_strategy": {
+    "water_tolerance": 28,
+    "forest_tolerance": 28,
+    "mountain_tolerance": 30,
+    "road_tolerance": 30,
+    "gold_tolerance": 35,
+    "player_tolerance": 35,
+    "settlement_tolerance": 32,
+    "noise_removal": 45,
+    "min_area": 18,
+    "coordinate_correction": 35
+  },
+  "game_screenshot": {
+    "water_tolerance": 22,
+    "forest_tolerance": 24,
+    "mountain_tolerance": 24,
+    "road_tolerance": 24,
+    "gold_tolerance": 26,
+    "player_tolerance": 26,
+    "settlement_tolerance": 26,
+    "noise_removal": 55,
+    "min_area": 24,
+    "coordinate_correction": 25
+  },
+  "black_white": {
+    "water_tolerance": 15,
+    "forest_tolerance": 15,
+    "mountain_tolerance": 55,
+    "road_tolerance": 55,
+    "gold_tolerance": 15,
+    "player_tolerance": 15,
+    "settlement_tolerance": 15,
+    "noise_removal": 60,
+    "min_area": 20,
+    "coordinate_correction": 35
+  },
+  "text_heavy": {
+    "water_tolerance": 35,
+    "forest_tolerance": 35,
+    "mountain_tolerance": 35,
+    "road_tolerance": 35,
+    "gold_tolerance": 42,
+    "player_tolerance": 42,
+    "settlement_tolerance": 42,
+    "noise_removal": 65,
+    "min_area": 26,
+    "coordinate_correction": 40
+  },
+  "symmetric_balance": {
+    "water_tolerance": 30,
+    "forest_tolerance": 30,
+    "mountain_tolerance": 32,
+    "road_tolerance": 32,
+    "gold_tolerance": 38,
+    "player_tolerance": 38,
+    "settlement_tolerance": 38,
+    "noise_removal": 45,
+    "min_area": 18,
+    "coordinate_correction": 70
+  }
+}

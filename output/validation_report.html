@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>AoM MapForge 검증 리포트</title>
+  <style>
+    body { font-family: 'Malgun Gothic', Arial, sans-serif; margin: 32px; line-height: 1.55; color: #1f2933; }
+    h1, h2 { color: #263238; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+    th, td { border: 1px solid #cfd8dc; padding: 8px 10px; text-align: left; }
+    th { background: #edf2f7; }
+    li { margin: 4px 0; }
+    .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .compare img { max-width: 100%; border: 1px solid #cfd8dc; }
+  </style>
+</head>
+<body>
+  <h1>AoM MapForge 검증 리포트</h1>
+  <h2>XS Load Priority</h2>
+<table><tr><th>xs_mode</th><td>image_staged</td></tr><tr><th>xs_template</th><td>safe template + image feature flags</td></tr><tr><th>minimal_load_test_generated</th><td>True</td></tr><tr><th>safe_generated_map_generated</th><td>True</td></tr><tr><th>image_based_map_generated</th><td>True</td></tr></table>
+<h2>XS Debug Risk Lists</h2>
+<table><tr><th>passed</th><td>True</td></tr><tr><th>risky_functions</th><td>[]</td></tr><tr><th>risky_objects</th><td>[]</td></tr><tr><th>risky_terrains</th><td>[]</td></tr><tr><th>errors</th><td>[]</td></tr><tr><th>warnings</th><td>[]</td></tr></table>
+<h2>Vision 사용 여부</h2>
+<table><tr><th>vision_used</th><td>False</td></tr><tr><th>ocr_used</th><td>False</td></tr><tr><th>keywords</th><td>[]</td></tr><tr><th>notes</th><td>[&#x27;OPENAI_API_KEY가 없어 Vision API를 사용하지 않고 로컬 분석으로 자동 전환합니다.&#x27;, &#x27;이미지가 없어 OCR을 건너뛰고 로컬 분석으로 진행합니다.&#x27;]</td></tr></table>
+<h2>OCR 사용 여부</h2>
+<p>OCR 키워드 없음</p>
+<h2>이미지 윤곽 추출 결과</h2>
+<p>-</p><ul><li>이미지가 없어 윤곽 추출을 건너뛰었습니다.</li></ul>
+<h2>검증 요약</h2>
+<p>오류 없음</p><p>경고 없음</p>
+<h2>XS 스크립트 구조 검사</h2>
+<p>오류 없음</p><p>경고 없음</p>
+<h2>자동 보정 내역</h2>
+<ul><li>1v1 팀전 시작 위치 템플릿을 적용했습니다.</li><li>user_corrections.json의 시작 위치를 자동 분석보다 우선 반영했습니다.</li><li>수동 보정 데이터를 적용했습니다.</li><li>구조 분석 시작 위치를 플레이어 배치에 반영했습니다.</li><li>구조 분석 확장 지역을 정착지 후보로 반영했습니다.</li></ul>
+<h2>설치 경로 검사</h2>
+<table><tr><th>path</th><td>E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains</td></tr><tr><th>notes</th><td>[&#x27;AoM:EE 설치 경로를 찾았습니다: E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains&#x27;]</td></tr></table><ul><li>AoM:EE 설치 경로를 찾았습니다: E:\ststst\steamapps\common\Age of Mythology\mods\BalancedSymmetricalPlains</li></ul>
+<h2>템플릿 검증 결과</h2>
+<p>템플릿 보정 필요 없음</p>
+<h2>팀전 배치 검증</h2>
+<p>1v1</p>
+<h2>사용자가 입력한 로드 테스트 결과</h2>
+<table><tr><th>result</th><td>로드 성공</td></tr><tr><th>details</th><td>자동 설치 시뮬레이션 통과</td></tr></table><ul><li>현재 설정을 유지하고 이미지 유사도 개선에 집중합니다.</li></ul>
+<h2>밸런스 거리 지표</h2>
+<table><tr><th>플레이어</th><th>금광</th><th>숲</th><th>사냥감</th><th>정착지</th><th>중앙</th></tr><tr><td>1</td><td>9.9</td><td>6.0</td><td>7.07</td><td>14.14</td><td>30.0</td></tr><tr><td>2</td><td>9.9</td><td>6.0</td><td>7.81</td><td>15.81</td><td>30.0</td></tr></table>
+<h2>해결 방법</h2>
+<p>오류가 있으면 templates 파일의 오브젝트명과 지형명을 확인하고, 시작 위치 또는 자원 위치를 다시 생성하세요.</p>
+</body>
+</html>

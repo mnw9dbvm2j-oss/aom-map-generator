@@ -1,0 +1,6 @@
+base_land=GrassA
+hill=GrassDirt25
+forest_floor=ForestFloorPine
+forest_type=oak forest
+road=RoadA
+water=Greek River

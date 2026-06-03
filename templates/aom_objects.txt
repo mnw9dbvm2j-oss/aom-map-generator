@@ -1,0 +1,7 @@
+starting_settlement=Settlement Level 1
+starting_tower=tower
+starting_food=chicken
+gold_mine=Gold mine
+huntable=deer
+settlement=Settlement
+relic=relic

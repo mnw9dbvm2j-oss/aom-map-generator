@@ -1,0 +1,23 @@
+{
+  "package": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant\\AoM_MapForge",
+  "manual": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant_manual_install\\AoM_MapForge",
+  "commands": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant_install_commands.txt",
+  "report": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\candidate_gallery_report.html",
+  "install_result": {
+    "selected_variant": "Variant_A",
+    "package_root": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant\\AoM_MapForge",
+    "command_path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant_install_commands.txt",
+    "installed_path": "",
+    "installed": false,
+    "direct_write_available": false,
+    "output_sha256": "48CC45B0EF19F6557CD625854F4DBE3096E4D8128F72880242C1B5813E72A5B8",
+    "installed_sha256": "",
+    "same": false,
+    "errors": [],
+    "warnings": [
+      "게임 mods 폴더에 직접 쓸 수 없어 수동 설치 패키지와 명령어를 생성했습니다."
+    ]
+  },
+  "debug": "passed: True\nerrors:\n- none\nwarnings:\n- none\nrisky_functions:\n- none\nrisky_objects:\n- none\nrisky_terrains:\n- none",
+  "fail": []
+}

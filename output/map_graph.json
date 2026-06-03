@@ -1,0 +1,243 @@
+{
+  "nodes": [
+    {
+      "id": "start_1",
+      "kind": "start",
+      "x": 20.0,
+      "y": 50.0,
+      "label": "Player 1"
+    },
+    {
+      "id": "start_2",
+      "kind": "start",
+      "x": 80.0,
+      "y": 50.0,
+      "label": "Player 2"
+    },
+    {
+      "id": "settlement_1",
+      "kind": "settlement",
+      "x": 4,
+      "y": 60,
+      "label": "p1 settlement"
+    },
+    {
+      "id": "settlement_2",
+      "kind": "settlement",
+      "x": 96,
+      "y": 60,
+      "label": "p2 settlement"
+    },
+    {
+      "id": "settlement_3",
+      "kind": "settlement",
+      "x": 65,
+      "y": 55,
+      "label": "manual settlement"
+    },
+    {
+      "id": "settlement_4",
+      "kind": "settlement",
+      "x": 30.0,
+      "y": 60.0,
+      "label": "player 1 expansion"
+    },
+    {
+      "id": "gold_1",
+      "kind": "gold",
+      "x": 13,
+      "y": 57,
+      "label": "p1 safe gold"
+    },
+    {
+      "id": "gold_2",
+      "kind": "gold",
+      "x": 2,
+      "y": 42,
+      "label": "p1 forward gold"
+    },
+    {
+      "id": "gold_3",
+      "kind": "gold",
+      "x": 87,
+      "y": 57,
+      "label": "p2 safe gold"
+    },
+    {
+      "id": "gold_4",
+      "kind": "gold",
+      "x": 98,
+      "y": 42,
+      "label": "p2 forward gold"
+    },
+    {
+      "id": "gold_5",
+      "kind": "gold",
+      "x": 50,
+      "y": 50,
+      "label": "manual gold"
+    },
+    {
+      "id": "relic_1",
+      "kind": "relic",
+      "x": 50,
+      "y": 26,
+      "label": "north relic"
+    },
+    {
+      "id": "relic_2",
+      "kind": "relic",
+      "x": 50,
+      "y": 74,
+      "label": "south relic"
+    },
+    {
+      "id": "hub_1",
+      "kind": "central_hub",
+      "x": 50.0,
+      "y": 50.0,
+      "label": "central strongpoint"
+    },
+    {
+      "id": "bridge_1",
+      "kind": "bridge",
+      "x": 35.0,
+      "y": 50.0,
+      "label": "bridge 1"
+    },
+    {
+      "id": "bridge_2",
+      "kind": "bridge",
+      "x": 65.0,
+      "y": 50.0,
+      "label": "bridge 2"
+    },
+    {
+      "id": "bridge_3",
+      "kind": "bridge",
+      "x": 50.0,
+      "y": 35.0,
+      "label": "bridge 3"
+    },
+    {
+      "id": "bridge_4",
+      "kind": "bridge",
+      "x": 50.0,
+      "y": 65.0,
+      "label": "bridge 4"
+    }
+  ],
+  "edges": [
+    {
+      "source": "start_1",
+      "target": "settlement_4",
+      "kind": "land",
+      "distance": 14.14,
+      "notes": ""
+    },
+    {
+      "source": "start_1",
+      "target": "settlement_1",
+      "kind": "land",
+      "distance": 18.87,
+      "notes": ""
+    },
+    {
+      "source": "start_2",
+      "target": "settlement_3",
+      "kind": "land",
+      "distance": 15.81,
+      "notes": ""
+    },
+    {
+      "source": "start_2",
+      "target": "settlement_2",
+      "kind": "land",
+      "distance": 18.87,
+      "notes": ""
+    },
+    {
+      "source": "start_1",
+      "target": "gold_1",
+      "kind": "land",
+      "distance": 9.9,
+      "notes": ""
+    },
+    {
+      "source": "start_1",
+      "target": "gold_2",
+      "kind": "land",
+      "distance": 19.7,
+      "notes": ""
+    },
+    {
+      "source": "start_2",
+      "target": "gold_3",
+      "kind": "land",
+      "distance": 9.9,
+      "notes": ""
+    },
+    {
+      "source": "start_2",
+      "target": "gold_4",
+      "kind": "land",
+      "distance": 19.7,
+      "notes": ""
+    },
+    {
+      "source": "start_1",
+      "target": "hub_1",
+      "kind": "land",
+      "distance": 30.0,
+      "notes": "central access"
+    },
+    {
+      "source": "start_2",
+      "target": "hub_1",
+      "kind": "land",
+      "distance": 30.0,
+      "notes": "central access"
+    },
+    {
+      "source": "bridge_1",
+      "target": "hub_1",
+      "kind": "bridge",
+      "distance": 15.0,
+      "notes": "bridge connection"
+    },
+    {
+      "source": "bridge_2",
+      "target": "hub_1",
+      "kind": "bridge",
+      "distance": 15.0,
+      "notes": "bridge connection"
+    },
+    {
+      "source": "bridge_3",
+      "target": "hub_1",
+      "kind": "bridge",
+      "distance": 15.0,
+      "notes": "bridge connection"
+    },
+    {
+      "source": "bridge_4",
+      "target": "hub_1",
+      "kind": "bridge",
+      "distance": 15.0,
+      "notes": "bridge connection"
+    }
+  ],
+  "metrics": {
+    "node_count": 18,
+    "edge_count": 14,
+    "waterway_count": 3,
+    "bridge_count": 4,
+    "chokepoint_count": 8,
+    "central_hub_count": 1,
+    "symmetry_score": 1.0,
+    "symmetry": "left_right"
+  },
+  "notes": [
+    "Map graph describes starts, resources, hubs, and playable connections."
+  ]
+}

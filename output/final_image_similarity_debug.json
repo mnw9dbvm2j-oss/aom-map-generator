@@ -1,0 +1,98 @@
+{
+  "minimal_load_test.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_GOLD.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_FOREST.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_FOOD.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_SETTLEMENT.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_PLAYERS.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_WATER.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_FOREST.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_GOLD.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_FOOD.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "TEST_IMAGE_SETTLEMENT.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  },
+  "generated_map.xs": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "risky_functions": [],
+    "risky_objects": [],
+    "risky_terrains": []
+  }
+}

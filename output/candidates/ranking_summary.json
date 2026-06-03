@@ -1,0 +1,313 @@
+{
+  "history": [
+    {
+      "generation": 1,
+      "ranking": {
+        "ranking": [
+          {
+            "name": "Variant_D",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_D",
+            "scores": {
+              "similarity": 0.988,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.952,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_A",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_A",
+            "scores": {
+              "similarity": 0.987,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.951,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_E",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_E",
+            "scores": {
+              "similarity": 0.986,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.951,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_C",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_C",
+            "scores": {
+              "similarity": 0.959,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.942,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_B",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_B",
+            "scores": {
+              "similarity": 0.958,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.941,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          }
+        ],
+        "recommendations": {
+          "가장 원본과 유사": "Variant_D",
+          "가장 밸런스 좋음": "Variant_D",
+          "가장 팀전 적합": "Variant_D",
+          "가장 안전함": "Variant_D",
+          "종합 추천": "Variant_D"
+        }
+      }
+    },
+    {
+      "generation": 2,
+      "ranking": {
+        "ranking": [
+          {
+            "name": "Variant_A",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_A",
+            "scores": {
+              "similarity": 0.988,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.952,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_D",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_D",
+            "scores": {
+              "similarity": 0.988,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.952,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_E",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_E",
+            "scores": {
+              "similarity": 0.987,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.951,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_B",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_B",
+            "scores": {
+              "similarity": 0.959,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.942,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          },
+          {
+            "name": "Variant_C",
+            "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_C",
+            "scores": {
+              "similarity": 0.959,
+              "load_stability": 1.0,
+              "resource_balance": 1.0,
+              "chokepoint": 1.0,
+              "expandability": 0.72,
+              "team_fit": 0.78
+            },
+            "total": 0.942,
+            "tags": [
+              "가장 원본과 유사",
+              "가장 밸런스 좋음",
+              "가장 안전함"
+            ]
+          }
+        ],
+        "recommendations": {
+          "가장 원본과 유사": "Variant_A",
+          "가장 밸런스 좋음": "Variant_A",
+          "가장 팀전 적합": "Variant_A",
+          "가장 안전함": "Variant_A",
+          "종합 추천": "Variant_A"
+        }
+      }
+    }
+  ],
+  "final_ranking": {
+    "ranking": [
+      {
+        "name": "Variant_A",
+        "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_A",
+        "scores": {
+          "similarity": 0.988,
+          "load_stability": 1.0,
+          "resource_balance": 1.0,
+          "chokepoint": 1.0,
+          "expandability": 0.72,
+          "team_fit": 0.78
+        },
+        "total": 0.952,
+        "tags": [
+          "가장 원본과 유사",
+          "가장 밸런스 좋음",
+          "가장 안전함"
+        ]
+      },
+      {
+        "name": "Variant_D",
+        "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_D",
+        "scores": {
+          "similarity": 0.988,
+          "load_stability": 1.0,
+          "resource_balance": 1.0,
+          "chokepoint": 1.0,
+          "expandability": 0.72,
+          "team_fit": 0.78
+        },
+        "total": 0.952,
+        "tags": [
+          "가장 원본과 유사",
+          "가장 밸런스 좋음",
+          "가장 안전함"
+        ]
+      },
+      {
+        "name": "Variant_E",
+        "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_E",
+        "scores": {
+          "similarity": 0.987,
+          "load_stability": 1.0,
+          "resource_balance": 1.0,
+          "chokepoint": 1.0,
+          "expandability": 0.72,
+          "team_fit": 0.78
+        },
+        "total": 0.951,
+        "tags": [
+          "가장 원본과 유사",
+          "가장 밸런스 좋음",
+          "가장 안전함"
+        ]
+      },
+      {
+        "name": "Variant_B",
+        "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_B",
+        "scores": {
+          "similarity": 0.959,
+          "load_stability": 1.0,
+          "resource_balance": 1.0,
+          "chokepoint": 1.0,
+          "expandability": 0.72,
+          "team_fit": 0.78
+        },
+        "total": 0.942,
+        "tags": [
+          "가장 원본과 유사",
+          "가장 밸런스 좋음",
+          "가장 안전함"
+        ]
+      },
+      {
+        "name": "Variant_C",
+        "folder": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\candidates\\Variant_C",
+        "scores": {
+          "similarity": 0.959,
+          "load_stability": 1.0,
+          "resource_balance": 1.0,
+          "chokepoint": 1.0,
+          "expandability": 0.72,
+          "team_fit": 0.78
+        },
+        "total": 0.942,
+        "tags": [
+          "가장 원본과 유사",
+          "가장 밸런스 좋음",
+          "가장 안전함"
+        ]
+      }
+    ],
+    "recommendations": {
+      "가장 원본과 유사": "Variant_A",
+      "가장 밸런스 좋음": "Variant_A",
+      "가장 팀전 적합": "Variant_A",
+      "가장 안전함": "Variant_A",
+      "종합 추천": "Variant_A"
+    }
+  }
+}

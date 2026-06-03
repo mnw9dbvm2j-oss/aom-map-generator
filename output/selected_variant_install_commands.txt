@@ -1,0 +1,35 @@
+# AoM MapForge selected variant install commands
+# Run in Administrator PowerShell.
+$Package = 'C:\Users\박금자\OneDrive\문서\New project\AoM_MapForge\output\selected_variant_manual_install\AoM_MapForge_Final'
+$Target = 'E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge_Final'
+$Backup = 'C:\Users\박금자\OneDrive\문서\New project\AoM_MapForge\output\backups\20260604_005713_selected_variant'
+$ExpectedHash = 'E7DA1A293213D972B0019DFCD5AF09E0EEBB604D08AF34D3C59B62807AE8918B'
+New-Item -ItemType Directory -Force -Path $Backup | Out-Null
+$BackupTargets = @(
+  Join-Path $Target 'mod.xml',
+  Join-Path $Target 'rm2\generated_map.xs',
+  Join-Path $Target 'rm2\generated_map.xml',
+  Join-Path $Target 'rm2\version2.8\generated_map.xs',
+  Join-Path $Target 'rm2\version2.8\generated_map.xml',
+  Join-Path $Target 'rm2\version2.8\randommaps.set'
+)
+foreach ($Item in $BackupTargets) {
+  if (Test-Path -LiteralPath $Item) {
+    $Relative = $Item.Substring($Target.Length).TrimStart('\')
+    $Dest = Join-Path $Backup $Relative
+    New-Item -ItemType Directory -Force -Path (Split-Path $Dest) | Out-Null
+    Copy-Item -LiteralPath $Item -Destination $Dest -Force
+  }
+}
+New-Item -ItemType Directory -Force -Path $Target | Out-Null
+Copy-Item -LiteralPath (Join-Path $Package '*') -Destination $Target -Recurse -Force
+$Installed = Join-Path $Target 'rm2\version2.8\generated_map.xs'
+$RandomMaps = Join-Path $Target 'rm2\version2.8\randommaps.set'
+$InstalledHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $Installed).Hash
+Write-Host "Game display name: AoMMF Variant A"
+Write-Host "Selected variant package: $Package"
+Write-Host "Backup folder: $Backup"
+Write-Host "Expected SHA256: $ExpectedHash"
+Write-Host "Installed SHA256: $InstalledHash"
+Write-Host "SHA match: $($InstalledHash -eq $ExpectedHash)"
+Write-Host "randommaps.set has generated_map: $((Get-Content -LiteralPath $RandomMaps -Raw) -match '<map>generated_map</map>')"

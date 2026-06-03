@@ -1,0 +1,126 @@
+{
+  "manual_root": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\manual_install\\AoM_MapForge",
+  "commands": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\install_commands.txt",
+  "debug": {
+    "TEST_MINIMAL": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\minimal_load_test.xs",
+      "size": 545,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_GOLD": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_GOLD.xs",
+      "size": 813,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_FOREST": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOREST.xs",
+      "size": 1081,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_FOOD": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOOD.xs",
+      "size": 1344,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_SETTLEMENT": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_SETTLEMENT.xs",
+      "size": 1650,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_PLAYERS": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_PLAYERS.xs",
+      "size": 1829,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_WATER": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_WATER.xs",
+      "size": 2188,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_FOREST": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOREST.xs",
+      "size": 2602,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_GOLD": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_GOLD.xs",
+      "size": 2750,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_FOOD": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOOD.xs",
+      "size": 2186,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "TEST_IMAGE_SETTLEMENT": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_SETTLEMENT.xs",
+      "size": 2068,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "generated_map": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs",
+      "size": 5363,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    }
+  }
+}

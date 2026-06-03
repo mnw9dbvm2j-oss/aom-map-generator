@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod>
+  <name>AoM_MapForge</name>
+  <displayName>AoM MapForge Generated Maps</displayName>
+  <version>1.0.0</version>
+  <author>AoM MapForge</author>
+  <description>Generated random maps and minimal load test maps.</description>
+  <type>Random Map</type>
+</mod>

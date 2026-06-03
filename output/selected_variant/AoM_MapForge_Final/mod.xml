@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod>
+  <name>AoM_MapForge_Final</name>
+  <displayName>AoMMF Variant A</displayName>
+  <version>1.0.0</version>
+  <author>AoM MapForge</author>
+  <description>Selected candidate map: Variant_A</description>
+  <type>Random Map</type>
+</mod>

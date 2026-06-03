@@ -1,0 +1,26 @@
+{
+  "mode": "1v1",
+  "players": [
+    {
+      "player": 1,
+      "gold_distance": 11.8,
+      "food_distance": 5.39,
+      "settlement_distance": 19.29,
+      "center_distance": 30.4138126514911,
+      "water_distance": 32.86,
+      "expansion_distance": 11.8
+    },
+    {
+      "player": 2,
+      "gold_distance": 11.8,
+      "food_distance": 5.83,
+      "settlement_distance": 18.9,
+      "center_distance": 30.4138126514911,
+      "water_distance": 32.86,
+      "expansion_distance": 11.8
+    }
+  ],
+  "warnings": [],
+  "corrections": [],
+  "score": 1.0
+}

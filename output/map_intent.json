@@ -1,0 +1,41 @@
+{
+  "summary": "local fallback interpretation",
+  "terrain_intent": [
+    "mountain_range",
+    "water_zones:2",
+    "forest_zones:4",
+    "chokepoints:2"
+  ],
+  "strategic_notes": [
+    "중앙 지역을 교전/보상 축으로 유지합니다.",
+    "수로 교차점과 다리를 병목 구조로 반영합니다.",
+    "확장 지역을 별도 거점으로 반영합니다."
+  ],
+  "arrows": [],
+  "labels": [],
+  "balance_requirements": [],
+  "requested_features": {
+    "water": false,
+    "forest": false,
+    "gold": false,
+    "food": false,
+    "settlement": false,
+    "chokepoint": false,
+    "center": true,
+    "central_strongpoint": true,
+    "bridge": true,
+    "waterway_crossing": true,
+    "mountain_range": true,
+    "expansion": true,
+    "four_player_symmetry": false,
+    "team_balance": false
+  },
+  "confidence": 0.35,
+  "used_vision_ai": false,
+  "used_ocr": false,
+  "notes": [
+    "MapIntent JSON은 generated_map.json의 validation.map_intent에도 저장됩니다.",
+    "OPENAI_API_KEY가 없어 Vision AI는 로컬 fallback으로 동작합니다.",
+    "이미지가 없어 OCR을 건너뛰고 로컬 분석으로 진행합니다."
+  ]
+}

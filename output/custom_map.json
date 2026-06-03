@@ -1,0 +1,257 @@
+{
+  "map_name": "custom_map",
+  "players": 2,
+  "balance_mode": "1v1",
+  "player_starts": [
+    {
+      "player": 1,
+      "x": 20,
+      "y": 50
+    },
+    {
+      "player": 2,
+      "x": 80,
+      "y": 50
+    }
+  ],
+  "terrain": [
+    {
+      "name": "main land",
+      "x": 50,
+      "y": 50,
+      "radius": 48,
+      "kind": "land",
+      "notes": "기본 평지"
+    },
+    {
+      "name": "west hills",
+      "x": 18,
+      "y": 52,
+      "radius": 10,
+      "kind": "hill",
+      "notes": "서쪽 능선"
+    },
+    {
+      "name": "east hills",
+      "x": 82,
+      "y": 48,
+      "radius": 10,
+      "kind": "hill",
+      "notes": "동쪽 능선"
+    },
+    {
+      "name": "north defensive highland",
+      "x": 50,
+      "y": 18,
+      "radius": 18,
+      "kind": "hill",
+      "notes": "북쪽 방어형 고지대"
+    }
+  ],
+  "water": [
+    {
+      "name": "north pond",
+      "x": 50,
+      "y": 8,
+      "radius": 7,
+      "kind": "lake",
+      "notes": "북쪽 작은 물"
+    },
+    {
+      "name": "south pond",
+      "x": 50,
+      "y": 92,
+      "radius": 7,
+      "kind": "lake",
+      "notes": "남쪽 작은 물"
+    }
+  ],
+  "forests": [
+    {
+      "name": "p1 back forest",
+      "x": 14,
+      "y": 50,
+      "radius": 8,
+      "kind": "forest",
+      "notes": "1번 후방 숲"
+    },
+    {
+      "name": "p2 back forest",
+      "x": 86,
+      "y": 50,
+      "radius": 8,
+      "kind": "forest",
+      "notes": "2번 후방 숲"
+    },
+    {
+      "name": "northwest forest",
+      "x": 28,
+      "y": 22,
+      "radius": 9,
+      "kind": "forest",
+      "notes": "북서 숲"
+    },
+    {
+      "name": "southeast forest",
+      "x": 72,
+      "y": 78,
+      "radius": 9,
+      "kind": "forest",
+      "notes": "남동 숲"
+    },
+    {
+      "name": "north cover forest",
+      "x": 50,
+      "y": 13,
+      "radius": 13,
+      "kind": "forest",
+      "notes": "북쪽 방어 숲"
+    }
+  ],
+  "gold_mines": [
+    {
+      "name": "p1 safe gold",
+      "x": 13,
+      "y": 57,
+      "count": 1,
+      "owner": 0,
+      "notes": "시작 안전 금광"
+    },
+    {
+      "name": "p1 forward gold",
+      "x": 2,
+      "y": 42,
+      "count": 1,
+      "owner": 0,
+      "notes": "전진 확장 금광"
+    },
+    {
+      "name": "p2 safe gold",
+      "x": 87,
+      "y": 57,
+      "count": 1,
+      "owner": 0,
+      "notes": "시작 안전 금광"
+    },
+    {
+      "name": "p2 forward gold",
+      "x": 98,
+      "y": 42,
+      "count": 1,
+      "owner": 0,
+      "notes": "전진 확장 금광"
+    },
+    {
+      "name": "central bonus gold mine",
+      "x": 50,
+      "y": 50,
+      "count": 1,
+      "owner": 0,
+      "notes": "중앙 위험 보상 금광"
+    }
+  ],
+  "animals": [
+    {
+      "name": "p1 hunt",
+      "x": 15,
+      "y": 44,
+      "count": 6,
+      "owner": 0,
+      "notes": "초반 사냥감"
+    },
+    {
+      "name": "p2 hunt",
+      "x": 85,
+      "y": 44,
+      "count": 6,
+      "owner": 0,
+      "notes": "초반 사냥감"
+    }
+  ],
+  "settlements": [
+    {
+      "name": "p1 settlement",
+      "x": 4,
+      "y": 60,
+      "count": 1,
+      "owner": 0,
+      "notes": "확장 정착지"
+    },
+    {
+      "name": "p2 settlement",
+      "x": 96,
+      "y": 60,
+      "count": 1,
+      "owner": 0,
+      "notes": "확장 정착지"
+    }
+  ],
+  "relics": [
+    {
+      "name": "north relic",
+      "x": 50,
+      "y": 26,
+      "count": 1,
+      "owner": 0,
+      "notes": "북쪽 유물"
+    },
+    {
+      "name": "south relic",
+      "x": 50,
+      "y": 74,
+      "count": 1,
+      "owner": 0,
+      "notes": "남쪽 유물"
+    }
+  ],
+  "chokepoints": [
+    {
+      "name": "middle north pass",
+      "x": 50,
+      "y": 38,
+      "radius": 5,
+      "kind": "pass",
+      "notes": "중앙 북쪽 통로"
+    },
+    {
+      "name": "middle south pass",
+      "x": 50,
+      "y": 62,
+      "radius": 5,
+      "kind": "pass",
+      "notes": "중앙 남쪽 통로"
+    },
+    {
+      "name": "central contest area",
+      "x": 50,
+      "y": 50,
+      "radius": 9,
+      "kind": "chokepoint",
+      "notes": "중앙 교전 구역"
+    }
+  ],
+  "design_notes": [
+    "양 진영이 공평함",
+    "중앙 금광은 위험하지만 보상이 큼",
+    "북쪽은 방어에 유리함",
+    "source_image: C:\\Users\\박금자\\Downloads\\ChatGPT Image 2026년 6월 3일 오후 02_47_54.png"
+  ],
+  "balance_rules": [
+    "각 플레이어 시작 위치 주변에 안전 금광 1개 배치",
+    "각 플레이어 시작 위치 주변에 사냥감 1무리 배치",
+    "각 플레이어에게 확장 정착지 1개 제공",
+    "중앙 보상 자원은 모든 시작 위치에서 비슷한 위험 거리에 배치"
+  ],
+  "source_features": {
+    "analysis_mode": "color_heuristic",
+    "water_ratio": 0.055,
+    "forest_ratio": 0.029,
+    "mountain_ratio": 0.147,
+    "road_ratio": 0.021,
+    "left_right_symmetry": 0.918,
+    "top_bottom_symmetry": 0.874
+  },
+  "corrections": [],
+  "validation": {},
+  "similarity": {}
+}

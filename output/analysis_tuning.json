@@ -1,0 +1,14 @@
+{
+  "preset": "hand_drawn",
+  "water_tolerance": 42,
+  "forest_tolerance": 45,
+  "mountain_tolerance": 38,
+  "road_tolerance": 40,
+  "gold_tolerance": 50,
+  "player_tolerance": 50,
+  "settlement_tolerance": 45,
+  "noise_removal": 35,
+  "min_area": 12,
+  "coordinate_correction": 45,
+  "notes": []
+}

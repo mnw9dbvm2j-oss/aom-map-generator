@@ -1,0 +1,37 @@
+{
+  "TEST_MINIMAL": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\minimal_load_test.xs",
+    "size": 545,
+    "sha256": "59BD76FA96A47E5EED54CF3D7B43CD5332E777EFC473D5E0F9A8A28C4BD00232"
+  },
+  "TEST_GOLD": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_GOLD.xs",
+    "size": 813,
+    "sha256": "01C45B5ABCDA35F8E45E0EB6D10FE89C09A034A083608B28AF0070BC9177A474"
+  },
+  "TEST_FOREST": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOREST.xs",
+    "size": 1081,
+    "sha256": "A4B5D54407E1FAF5C7EF3FB1657B70D7B33A65F6434B69E830E9B9F2E33CA622"
+  },
+  "TEST_FOOD": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOOD.xs",
+    "size": 1344,
+    "sha256": "68DA762CC9E6D7ADBBF29A1548FE80CE72908FDCCF8D11EDE8EB6E9D7C147BF8"
+  },
+  "TEST_SETTLEMENT": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_SETTLEMENT.xs",
+    "size": 1650,
+    "sha256": "FBC2F1EAE65781363D3D68B852E517691F8C63DF31246DBEE95DAC5D67D1111D"
+  },
+  "safe_generated_map": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\safe_generated_map.xs",
+    "size": 1650,
+    "sha256": "FBC2F1EAE65781363D3D68B852E517691F8C63DF31246DBEE95DAC5D67D1111D"
+  },
+  "generated_map": {
+    "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs",
+    "size": 1650,
+    "sha256": "FBC2F1EAE65781363D3D68B852E517691F8C63DF31246DBEE95DAC5D67D1111D"
+  }
+}

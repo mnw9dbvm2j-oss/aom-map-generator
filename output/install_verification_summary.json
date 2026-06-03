@@ -1,0 +1,38 @@
+{
+  "manual_root": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\manual_install\\AoM_MapForge",
+  "commands": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\install_commands.txt",
+  "admin": false,
+  "writeable": false,
+  "output_sha256": "59BD76FA96A47E5EED54CF3D7B43CD5332E777EFC473D5E0F9A8A28C4BD00232",
+  "installed_sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+  "same": false,
+  "test_minimal_exists": false,
+  "randommaps_has_generated": true,
+  "randommaps_has_test_minimal": false,
+  "nested_mods": [
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods"
+  ],
+  "generated_map_files": [
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\version1.0\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\version2.8\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\version1.0\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\version2.8\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\rm2\\AoM_MapForge\\rm2\\generated_map.xs",
+    "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\rm2\\generated_map.xs"
+  ],
+  "recommendations": [
+    "mods 폴더 안에 다시 mods 폴더가 있습니다. 해당 중첩 모드는 백업 후 비활성화하거나 정리하세요.",
+    "generated_map.xs가 여러 위치에 있습니다. AoM_MapForge 단일 모드 경로만 남기는 것을 권장합니다.",
+    "generated_map 등록이 여러 randommaps.set에 있습니다. 활성 모드 우선순위 충돌 가능성이 있습니다.",
+    "TEST_MINIMAL 등록이 없습니다. 수동 설치 패키지를 복사한 뒤 다시 검사하세요.",
+    "BalancedSymmetricalPlains가 활성화되어 있습니다. 테스트 중에는 AoM_MapForge만 활성화해 충돌을 줄이세요."
+  ],
+  "errors": [
+    "실제 게임 폴더의 generated_map.xs가 output/generated_map.xs와 다릅니다.",
+    "TEST_MINIMAL.xs가 실제 게임 폴더에 없습니다.",
+    "randommaps.set에 TEST_MINIMAL 등록이 없습니다."
+  ]
+}

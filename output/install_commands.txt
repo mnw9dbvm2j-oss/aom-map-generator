@@ -1,0 +1,45 @@
+# AoM MapForge final map install commands
+# Run this in an Administrator PowerShell window.
+$Manual = 'C:\Users\박금자\OneDrive\문서\New project\AoM_MapForge\output\manual_install\AoM_MapForge_Final'
+$Target = 'E:\ststst\steamapps\common\Age of Mythology\mods\AoM_MapForge_Final'
+$Backup = 'C:\Users\박금자\OneDrive\문서\New project\AoM_MapForge\output\backups\20260604_005713'
+$ExpectedGeneratedHash = 'B151D7FA83280F1E63388432C7290A76FDB27E03B6F51059AD3C93423E582814'
+
+Write-Host 'AoM MapForge final install starting...'
+New-Item -ItemType Directory -Force -Path $Backup | Out-Null
+
+$BackupTargets = @(
+  Join-Path $Target 'mod.xml',
+  Join-Path $Target 'rm2\generated_map.xs',
+  Join-Path $Target 'rm2\version2.8\generated_map.xs',
+  Join-Path $Target 'rm2\version2.8\randommaps.set'
+)
+
+foreach ($Item in $BackupTargets) {
+  if (Test-Path -LiteralPath $Item) {
+    $Relative = $Item.Substring($Target.Length).TrimStart('\')
+    $Dest = Join-Path $Backup $Relative
+    New-Item -ItemType Directory -Force -Path (Split-Path $Dest) | Out-Null
+    Copy-Item -LiteralPath $Item -Destination $Dest -Force
+  }
+}
+
+if (-not (Test-Path -LiteralPath $Manual)) {
+  throw "Manual install package not found: $Manual"
+}
+
+New-Item -ItemType Directory -Force -Path $Target | Out-Null
+Copy-Item -LiteralPath (Join-Path $Manual '*') -Destination $Target -Recurse -Force
+
+$Installed = Join-Path $Target 'rm2\version2.8\generated_map.xs'
+$RandomMaps = Join-Path $Target 'rm2\version2.8\randommaps.set'
+$InstalledHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $Installed).Hash
+
+Write-Host "Backup folder: $Backup"
+Write-Host "Installed generated_map.xs: $Installed"
+Write-Host "Expected SHA256: $ExpectedGeneratedHash"
+Write-Host "Installed SHA256: $InstalledHash"
+Write-Host "generated_map SHA match: $($InstalledHash -eq $ExpectedGeneratedHash)"
+Write-Host "randommaps.set has generated_map: $((Get-Content -LiteralPath $RandomMaps -Raw) -match '<map>generated_map</map>')"
+Write-Host "Active map entries in final randommaps.set: $((Select-String -LiteralPath $RandomMaps -Pattern '<map>' -AllMatches).Matches.Count)"
+Write-Host 'AoM MapForge final install finished.'

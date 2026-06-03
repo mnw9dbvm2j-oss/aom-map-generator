@@ -1,0 +1,1181 @@
+{
+  "map_name": "structure_test_map_Variant_D_Variant_A",
+  "players": 2,
+  "balance_mode": "1v1",
+  "player_starts": [
+    {
+      "player": 1,
+      "x": 20.0,
+      "y": 45.0
+    },
+    {
+      "player": 2,
+      "x": 80.0,
+      "y": 45.0
+    }
+  ],
+  "terrain": [
+    {
+      "name": "main land",
+      "x": 50,
+      "y": 50,
+      "radius": 48,
+      "kind": "land",
+      "notes": "기본 평지"
+    },
+    {
+      "name": "west hills",
+      "x": 18,
+      "y": 52,
+      "radius": 10,
+      "kind": "hill",
+      "notes": "서쪽 능선"
+    },
+    {
+      "name": "east hills",
+      "x": 82,
+      "y": 48,
+      "radius": 10,
+      "kind": "hill",
+      "notes": "동쪽 능선"
+    }
+  ],
+  "water": [
+    {
+      "name": "north pond",
+      "x": 50.0,
+      "y": 6.75,
+      "radius": 7,
+      "kind": "lake",
+      "notes": "북쪽 작은 물"
+    },
+    {
+      "name": "south pond",
+      "x": 50.0,
+      "y": 90.75,
+      "radius": 7,
+      "kind": "lake",
+      "notes": "남쪽 작은 물"
+    },
+    {
+      "name": "manual water",
+      "x": 50.0,
+      "y": 18.75,
+      "radius": 7,
+      "kind": "lake",
+      "notes": ""
+    }
+  ],
+  "forests": [
+    {
+      "name": "p1 back forest",
+      "x": 14.0,
+      "y": 48.75,
+      "radius": 8,
+      "kind": "forest",
+      "notes": "1번 후방 숲"
+    },
+    {
+      "name": "p2 back forest",
+      "x": 86.0,
+      "y": 48.75,
+      "radius": 8,
+      "kind": "forest",
+      "notes": "2번 후방 숲"
+    },
+    {
+      "name": "northwest forest",
+      "x": 28.0,
+      "y": 20.75,
+      "radius": 9,
+      "kind": "forest",
+      "notes": "북서 숲"
+    },
+    {
+      "name": "southeast forest",
+      "x": 72.0,
+      "y": 76.75,
+      "radius": 9,
+      "kind": "forest",
+      "notes": "남동 숲"
+    },
+    {
+      "name": "manual forest",
+      "x": 30.0,
+      "y": 28.75,
+      "radius": 8,
+      "kind": "forest",
+      "notes": ""
+    }
+  ],
+  "gold_mines": [
+    {
+      "name": "p1 safe gold",
+      "x": 13.0,
+      "y": 54.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "시작 안전 금광"
+    },
+    {
+      "name": "p1 forward gold",
+      "x": 4,
+      "y": 39.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "전진 확장 금광"
+    },
+    {
+      "name": "p2 safe gold",
+      "x": 87.0,
+      "y": 54.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "시작 안전 금광"
+    },
+    {
+      "name": "p2 forward gold",
+      "x": 96,
+      "y": 39.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "전진 확장 금광"
+    },
+    {
+      "name": "manual gold",
+      "x": 50.0,
+      "y": 47.5,
+      "count": 1,
+      "owner": 0,
+      "notes": ""
+    },
+    {
+      "name": "variant center gold",
+      "x": 50.0,
+      "y": 50.0,
+      "count": 1,
+      "owner": 0,
+      "notes": "후보 중앙 보상 금광"
+    }
+  ],
+  "animals": [
+    {
+      "name": "p1 hunt",
+      "x": 15.0,
+      "y": 42.0,
+      "count": 6,
+      "owner": 0,
+      "notes": "초반 사냥감"
+    },
+    {
+      "name": "p2 hunt",
+      "x": 85.0,
+      "y": 42.0,
+      "count": 6,
+      "owner": 0,
+      "notes": "초반 사냥감"
+    },
+    {
+      "name": "manual hunt",
+      "x": 25.0,
+      "y": 43.0,
+      "count": 2,
+      "owner": 0,
+      "notes": ""
+    }
+  ],
+  "settlements": [
+    {
+      "name": "p1 settlement",
+      "x": 4,
+      "y": 61.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "확장 정착지"
+    },
+    {
+      "name": "p2 settlement",
+      "x": 96,
+      "y": 61.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "확장 정착지"
+    },
+    {
+      "name": "manual settlement",
+      "x": 65.0,
+      "y": 56.5,
+      "count": 1,
+      "owner": 0,
+      "notes": ""
+    },
+    {
+      "name": "player 1 expansion",
+      "x": 30.0,
+      "y": 61.5,
+      "count": 1,
+      "owner": 0,
+      "notes": "구조 분석 확장 정착지"
+    }
+  ],
+  "relics": [
+    {
+      "name": "north relic",
+      "x": 50,
+      "y": 26,
+      "count": 1,
+      "owner": 0,
+      "notes": "북쪽 유물"
+    },
+    {
+      "name": "south relic",
+      "x": 50,
+      "y": 74,
+      "count": 1,
+      "owner": 0,
+      "notes": "남쪽 유물"
+    }
+  ],
+  "chokepoints": [
+    {
+      "name": "middle north pass",
+      "x": 50,
+      "y": 38,
+      "radius": 5,
+      "kind": "pass",
+      "notes": "중앙 북쪽 통로"
+    },
+    {
+      "name": "middle south pass",
+      "x": 50,
+      "y": 62,
+      "radius": 5,
+      "kind": "pass",
+      "notes": "중앙 남쪽 통로"
+    },
+    {
+      "name": "manual choke",
+      "x": 50,
+      "y": 50,
+      "radius": 5,
+      "kind": "chokepoint",
+      "notes": ""
+    },
+    {
+      "name": "manual center contest",
+      "x": 50,
+      "y": 50,
+      "radius": 8,
+      "kind": "chokepoint",
+      "notes": "수동 중앙 교전 지역"
+    },
+    {
+      "name": "bridge 1",
+      "x": 35.0,
+      "y": 50.0,
+      "radius": 5.0,
+      "kind": "pass",
+      "notes": "다리 병목"
+    },
+    {
+      "name": "bridge 2",
+      "x": 65.0,
+      "y": 50.0,
+      "radius": 5.0,
+      "kind": "pass",
+      "notes": "다리 병목"
+    }
+  ],
+  "design_notes": [
+    "중앙 거점, 수로 교차점, 다리 4개, 북쪽 산맥, 확장 지역, 좌우 대칭",
+    "source_image: not selected; generated from text template"
+  ],
+  "balance_rules": [
+    "각 플레이어 시작 위치 주변에 안전 금광 1개 배치",
+    "각 플레이어 시작 위치 주변에 사냥감 1무리 배치",
+    "각 플레이어에게 확장 정착지 1개 제공",
+    "중앙 보상 자원은 모든 시작 위치에서 비슷한 위험 거리에 배치"
+  ],
+  "source_features": {
+    "analysis_mode": "text_template",
+    "water_ratio": 0.0,
+    "forest_ratio": 0.0,
+    "mountain_ratio": 0.0,
+    "road_ratio": 0.0,
+    "left_right_symmetry": 0.75,
+    "top_bottom_symmetry": 0.55,
+    "structure": {
+      "starts": [
+        {
+          "kind": "start",
+          "name": "player 1",
+          "x": 20,
+          "y": 50,
+          "radius": 5.0,
+          "confidence": 0.8,
+          "source": "map_data",
+          "notes": ""
+        },
+        {
+          "kind": "start",
+          "name": "player 2",
+          "x": 80,
+          "y": 50,
+          "radius": 5.0,
+          "confidence": 0.8,
+          "source": "map_data",
+          "notes": ""
+        }
+      ],
+      "central_hubs": [
+        {
+          "kind": "central_hub",
+          "name": "central strongpoint",
+          "x": 50.0,
+          "y": 50.0,
+          "radius": 10.0,
+          "confidence": 0.7,
+          "source": "intent",
+          "notes": "중앙 거점"
+        }
+      ],
+      "waterways": [
+        {
+          "kind": "waterway",
+          "name": "north pond",
+          "x": 50,
+          "y": 8,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": "북쪽 작은 물"
+        },
+        {
+          "kind": "waterway",
+          "name": "south pond",
+          "x": 50,
+          "y": 92,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": "남쪽 작은 물"
+        },
+        {
+          "kind": "waterway",
+          "name": "manual water",
+          "x": 50,
+          "y": 20,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": ""
+        }
+      ],
+      "bridges": [
+        {
+          "kind": "bridge",
+          "name": "bridge 1",
+          "x": 35.0,
+          "y": 50.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 2",
+          "x": 65.0,
+          "y": 50.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 3",
+          "x": 50.0,
+          "y": 35.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 4",
+          "x": 50.0,
+          "y": 65.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        }
+      ],
+      "mountain_ranges": [
+        {
+          "kind": "mountain_range",
+          "name": "northern ridge",
+          "x": 50.0,
+          "y": 18.0,
+          "radius": 16.0,
+          "confidence": 0.6,
+          "source": "intent",
+          "notes": "북쪽 방어 산맥"
+        }
+      ],
+      "chokepoints": [
+        {
+          "kind": "chokepoint",
+          "name": "bridge 1",
+          "x": 35.0,
+          "y": 50.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 2",
+          "x": 65.0,
+          "y": 50.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 3",
+          "x": 50.0,
+          "y": 35.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 4",
+          "x": 50.0,
+          "y": 65.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "middle north pass",
+          "x": 50,
+          "y": 38,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "중앙 북쪽 통로"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "middle south pass",
+          "x": 50,
+          "y": 62,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "중앙 남쪽 통로"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "manual choke",
+          "x": 50,
+          "y": 50,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": ""
+        },
+        {
+          "kind": "chokepoint",
+          "name": "manual center contest",
+          "x": 50,
+          "y": 50,
+          "radius": 8,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "수동 중앙 교전 지역"
+        }
+      ],
+      "battle_zones": [
+        {
+          "kind": "battle_zone",
+          "name": "main battle zone",
+          "x": 50.0,
+          "y": 50.0,
+          "radius": 14.0,
+          "confidence": 0.7,
+          "source": "intent",
+          "notes": "주요 교전 지역"
+        }
+      ],
+      "expansions": [
+        {
+          "kind": "expansion",
+          "name": "player 1 expansion",
+          "x": 30.0,
+          "y": 60.0,
+          "radius": 6.0,
+          "confidence": 0.65,
+          "source": "derived",
+          "notes": ""
+        },
+        {
+          "kind": "expansion",
+          "name": "player 2 expansion",
+          "x": 70.0,
+          "y": 60.0,
+          "radius": 6.0,
+          "confidence": 0.65,
+          "source": "derived",
+          "notes": ""
+        }
+      ],
+      "symmetry": "left_right",
+      "notes": [
+        "색상 면적보다 시작점, 중앙축, 수로, 다리, 병목, 확장 위치를 우선 해석했습니다."
+      ]
+    },
+    "structure_priority": "graph_over_color"
+  },
+  "corrections": [
+    "1v1 팀전 시작 위치 템플릿을 적용했습니다.",
+    "user_corrections.json의 시작 위치를 자동 분석보다 우선 반영했습니다.",
+    "수동 보정 데이터를 적용했습니다.",
+    "구조 분석 시작 위치를 플레이어 배치에 반영했습니다.",
+    "구조 분석 확장 지역을 정착지 후보로 반영했습니다.",
+    "structure_test_map_Variant_D 후보 변형 적용",
+    "structure_test_map_Variant_D_Variant_A 후보 변형 적용"
+  ],
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "vision": {
+      "vision_used": false,
+      "ocr_used": false,
+      "keywords": [],
+      "notes": [
+        "OPENAI_API_KEY가 없어 Vision API를 사용하지 않고 로컬 분석으로 자동 전환합니다.",
+        "이미지가 없어 OCR을 건너뛰고 로컬 분석으로 진행합니다."
+      ]
+    },
+    "map_intent": {
+      "summary": "local fallback interpretation",
+      "terrain_intent": [
+        "mountain_range",
+        "water_zones:2",
+        "forest_zones:4",
+        "chokepoints:2"
+      ],
+      "strategic_notes": [
+        "중앙 지역을 교전/보상 축으로 유지합니다.",
+        "수로 교차점과 다리를 병목 구조로 반영합니다.",
+        "확장 지역을 별도 거점으로 반영합니다."
+      ],
+      "arrows": [],
+      "labels": [],
+      "balance_requirements": [],
+      "requested_features": {
+        "water": false,
+        "forest": false,
+        "gold": false,
+        "food": false,
+        "settlement": false,
+        "chokepoint": false,
+        "center": true,
+        "central_strongpoint": true,
+        "bridge": true,
+        "waterway_crossing": true,
+        "mountain_range": true,
+        "expansion": true,
+        "four_player_symmetry": false,
+        "team_balance": false
+      },
+      "confidence": 0.35,
+      "used_vision_ai": false,
+      "used_ocr": false,
+      "notes": [
+        "MapIntent JSON은 generated_map.json의 validation.map_intent에도 저장됩니다.",
+        "OPENAI_API_KEY가 없어 Vision AI는 로컬 fallback으로 동작합니다.",
+        "이미지가 없어 OCR을 건너뛰고 로컬 분석으로 진행합니다."
+      ]
+    },
+    "map_structure": {
+      "starts": [
+        {
+          "kind": "start",
+          "name": "player 1",
+          "x": 20,
+          "y": 50,
+          "radius": 5.0,
+          "confidence": 0.8,
+          "source": "map_data",
+          "notes": ""
+        },
+        {
+          "kind": "start",
+          "name": "player 2",
+          "x": 80,
+          "y": 50,
+          "radius": 5.0,
+          "confidence": 0.8,
+          "source": "map_data",
+          "notes": ""
+        }
+      ],
+      "central_hubs": [
+        {
+          "kind": "central_hub",
+          "name": "central strongpoint",
+          "x": 50.0,
+          "y": 50.0,
+          "radius": 10.0,
+          "confidence": 0.7,
+          "source": "intent",
+          "notes": "중앙 거점"
+        }
+      ],
+      "waterways": [
+        {
+          "kind": "waterway",
+          "name": "north pond",
+          "x": 50,
+          "y": 8,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": "북쪽 작은 물"
+        },
+        {
+          "kind": "waterway",
+          "name": "south pond",
+          "x": 50,
+          "y": 92,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": "남쪽 작은 물"
+        },
+        {
+          "kind": "waterway",
+          "name": "manual water",
+          "x": 50,
+          "y": 20,
+          "radius": 7,
+          "confidence": 0.75,
+          "source": "map_data",
+          "notes": ""
+        }
+      ],
+      "bridges": [
+        {
+          "kind": "bridge",
+          "name": "bridge 1",
+          "x": 35.0,
+          "y": 50.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 2",
+          "x": 65.0,
+          "y": 50.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 3",
+          "x": 50.0,
+          "y": 35.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        },
+        {
+          "kind": "bridge",
+          "name": "bridge 4",
+          "x": 50.0,
+          "y": 65.0,
+          "radius": 4.0,
+          "confidence": 0.65,
+          "source": "intent",
+          "notes": "다리 연결"
+        }
+      ],
+      "mountain_ranges": [
+        {
+          "kind": "mountain_range",
+          "name": "northern ridge",
+          "x": 50.0,
+          "y": 18.0,
+          "radius": 16.0,
+          "confidence": 0.6,
+          "source": "intent",
+          "notes": "북쪽 방어 산맥"
+        }
+      ],
+      "chokepoints": [
+        {
+          "kind": "chokepoint",
+          "name": "bridge 1",
+          "x": 35.0,
+          "y": 50.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 2",
+          "x": 65.0,
+          "y": 50.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 3",
+          "x": 50.0,
+          "y": 35.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "bridge 4",
+          "x": 50.0,
+          "y": 65.0,
+          "radius": 5.0,
+          "confidence": 0.65,
+          "source": "bridge",
+          "notes": "다리 병목"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "middle north pass",
+          "x": 50,
+          "y": 38,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "중앙 북쪽 통로"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "middle south pass",
+          "x": 50,
+          "y": 62,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "중앙 남쪽 통로"
+        },
+        {
+          "kind": "chokepoint",
+          "name": "manual choke",
+          "x": 50,
+          "y": 50,
+          "radius": 5,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": ""
+        },
+        {
+          "kind": "chokepoint",
+          "name": "manual center contest",
+          "x": 50,
+          "y": 50,
+          "radius": 8,
+          "confidence": 0.7,
+          "source": "map_data",
+          "notes": "수동 중앙 교전 지역"
+        }
+      ],
+      "battle_zones": [
+        {
+          "kind": "battle_zone",
+          "name": "main battle zone",
+          "x": 50.0,
+          "y": 50.0,
+          "radius": 14.0,
+          "confidence": 0.7,
+          "source": "intent",
+          "notes": "주요 교전 지역"
+        }
+      ],
+      "expansions": [
+        {
+          "kind": "expansion",
+          "name": "player 1 expansion",
+          "x": 30.0,
+          "y": 60.0,
+          "radius": 6.0,
+          "confidence": 0.65,
+          "source": "derived",
+          "notes": ""
+        },
+        {
+          "kind": "expansion",
+          "name": "player 2 expansion",
+          "x": 70.0,
+          "y": 60.0,
+          "radius": 6.0,
+          "confidence": 0.65,
+          "source": "derived",
+          "notes": ""
+        }
+      ],
+      "symmetry": "left_right",
+      "notes": [
+        "색상 면적보다 시작점, 중앙축, 수로, 다리, 병목, 확장 위치를 우선 해석했습니다."
+      ]
+    },
+    "map_graph": {
+      "nodes": [
+        {
+          "id": "start_1",
+          "kind": "start",
+          "x": 20.0,
+          "y": 50.0,
+          "label": "Player 1"
+        },
+        {
+          "id": "start_2",
+          "kind": "start",
+          "x": 80.0,
+          "y": 50.0,
+          "label": "Player 2"
+        },
+        {
+          "id": "settlement_1",
+          "kind": "settlement",
+          "x": 4,
+          "y": 60,
+          "label": "p1 settlement"
+        },
+        {
+          "id": "settlement_2",
+          "kind": "settlement",
+          "x": 96,
+          "y": 60,
+          "label": "p2 settlement"
+        },
+        {
+          "id": "settlement_3",
+          "kind": "settlement",
+          "x": 65,
+          "y": 55,
+          "label": "manual settlement"
+        },
+        {
+          "id": "settlement_4",
+          "kind": "settlement",
+          "x": 30.0,
+          "y": 60.0,
+          "label": "player 1 expansion"
+        },
+        {
+          "id": "gold_1",
+          "kind": "gold",
+          "x": 13,
+          "y": 57,
+          "label": "p1 safe gold"
+        },
+        {
+          "id": "gold_2",
+          "kind": "gold",
+          "x": 2,
+          "y": 42,
+          "label": "p1 forward gold"
+        },
+        {
+          "id": "gold_3",
+          "kind": "gold",
+          "x": 87,
+          "y": 57,
+          "label": "p2 safe gold"
+        },
+        {
+          "id": "gold_4",
+          "kind": "gold",
+          "x": 98,
+          "y": 42,
+          "label": "p2 forward gold"
+        },
+        {
+          "id": "gold_5",
+          "kind": "gold",
+          "x": 50,
+          "y": 50,
+          "label": "manual gold"
+        },
+        {
+          "id": "relic_1",
+          "kind": "relic",
+          "x": 50,
+          "y": 26,
+          "label": "north relic"
+        },
+        {
+          "id": "relic_2",
+          "kind": "relic",
+          "x": 50,
+          "y": 74,
+          "label": "south relic"
+        },
+        {
+          "id": "hub_1",
+          "kind": "central_hub",
+          "x": 50.0,
+          "y": 50.0,
+          "label": "central strongpoint"
+        },
+        {
+          "id": "bridge_1",
+          "kind": "bridge",
+          "x": 35.0,
+          "y": 50.0,
+          "label": "bridge 1"
+        },
+        {
+          "id": "bridge_2",
+          "kind": "bridge",
+          "x": 65.0,
+          "y": 50.0,
+          "label": "bridge 2"
+        },
+        {
+          "id": "bridge_3",
+          "kind": "bridge",
+          "x": 50.0,
+          "y": 35.0,
+          "label": "bridge 3"
+        },
+        {
+          "id": "bridge_4",
+          "kind": "bridge",
+          "x": 50.0,
+          "y": 65.0,
+          "label": "bridge 4"
+        }
+      ],
+      "edges": [
+        {
+          "source": "start_1",
+          "target": "settlement_4",
+          "kind": "land",
+          "distance": 14.14,
+          "notes": ""
+        },
+        {
+          "source": "start_1",
+          "target": "settlement_1",
+          "kind": "land",
+          "distance": 18.87,
+          "notes": ""
+        },
+        {
+          "source": "start_2",
+          "target": "settlement_3",
+          "kind": "land",
+          "distance": 15.81,
+          "notes": ""
+        },
+        {
+          "source": "start_2",
+          "target": "settlement_2",
+          "kind": "land",
+          "distance": 18.87,
+          "notes": ""
+        },
+        {
+          "source": "start_1",
+          "target": "gold_1",
+          "kind": "land",
+          "distance": 9.9,
+          "notes": ""
+        },
+        {
+          "source": "start_1",
+          "target": "gold_2",
+          "kind": "land",
+          "distance": 19.7,
+          "notes": ""
+        },
+        {
+          "source": "start_2",
+          "target": "gold_3",
+          "kind": "land",
+          "distance": 9.9,
+          "notes": ""
+        },
+        {
+          "source": "start_2",
+          "target": "gold_4",
+          "kind": "land",
+          "distance": 19.7,
+          "notes": ""
+        },
+        {
+          "source": "start_1",
+          "target": "hub_1",
+          "kind": "land",
+          "distance": 30.0,
+          "notes": "central access"
+        },
+        {
+          "source": "start_2",
+          "target": "hub_1",
+          "kind": "land",
+          "distance": 30.0,
+          "notes": "central access"
+        },
+        {
+          "source": "bridge_1",
+          "target": "hub_1",
+          "kind": "bridge",
+          "distance": 15.0,
+          "notes": "bridge connection"
+        },
+        {
+          "source": "bridge_2",
+          "target": "hub_1",
+          "kind": "bridge",
+          "distance": 15.0,
+          "notes": "bridge connection"
+        },
+        {
+          "source": "bridge_3",
+          "target": "hub_1",
+          "kind": "bridge",
+          "distance": 15.0,
+          "notes": "bridge connection"
+        },
+        {
+          "source": "bridge_4",
+          "target": "hub_1",
+          "kind": "bridge",
+          "distance": 15.0,
+          "notes": "bridge connection"
+        }
+      ],
+      "metrics": {
+        "node_count": 18,
+        "edge_count": 14,
+        "waterway_count": 3,
+        "bridge_count": 4,
+        "chokepoint_count": 8,
+        "central_hub_count": 1,
+        "symmetry_score": 1.0,
+        "symmetry": "left_right"
+      },
+      "notes": [
+        "Map graph describes starts, resources, hubs, and playable connections."
+      ]
+    },
+    "contours": {},
+    "contour_notes": [
+      "이미지가 없어 윤곽 추출을 건너뛰었습니다."
+    ],
+    "analysis_tuning": {
+      "preset": "hand_drawn",
+      "water_tolerance": 42,
+      "forest_tolerance": 45,
+      "mountain_tolerance": 38,
+      "road_tolerance": 40,
+      "gold_tolerance": 50,
+      "player_tolerance": 50,
+      "settlement_tolerance": 45,
+      "noise_removal": 35,
+      "min_area": 12,
+      "coordinate_correction": 45,
+      "notes": []
+    },
+    "user_corrections_path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\user_corrections.json",
+    "aom_locator": {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains",
+      "notes": [
+        "AoM:EE 설치 경로를 찾았습니다: E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains"
+      ]
+    },
+    "load_feedback": {
+      "result": "로드 성공",
+      "details": "자동 설치 시뮬레이션 통과"
+    },
+    "feedback_recommendations": [
+      "현재 설정을 유지하고 이미지 유사도 개선에 집중합니다."
+    ],
+    "xs_mode": "image_staged",
+    "xs_template": "safe template + image feature flags",
+    "minimal_load_test_generated": true,
+    "safe_generated_map_generated": true,
+    "image_based_map_generated": true,
+    "image_stage_files": {
+      "image_players": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_PLAYERS.xs",
+      "image_water": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_WATER.xs",
+      "image_forest": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOREST.xs",
+      "image_gold": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_GOLD.xs",
+      "image_food": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_FOOD.xs",
+      "image_settlement": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_IMAGE_SETTLEMENT.xs",
+      "generated": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs"
+    },
+    "xs_debug": {
+      "passed": true,
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": [],
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "similarity": {
+    "goal": "이미지와 100% 유사한 맵을 목표로 하되, 안정성과 밸런스를 우선합니다.",
+    "overall": 0.872,
+    "metrics": {
+      "land_water_ratio": 0.963,
+      "forest_ratio": 0.911,
+      "left_right_symmetry": 0.75,
+      "top_bottom_symmetry": 0.55,
+      "start_distance": 1.0,
+      "gold_distance": 0.85,
+      "forest_distance": 0.85,
+      "center_battle_position": 1.0,
+      "chokepoint_position": 1.0,
+      "expansion_position": 0.85
+    },
+    "details": {
+      "source_water_ratio": 0.0,
+      "generated_water_ratio": 0.015,
+      "source_forest_ratio": 0.0,
+      "generated_forest_ratio": 0.035,
+      "player_start_count": 2,
+      "gold_count": 5,
+      "forest_zone_count": 5,
+      "water_zone_count": 3,
+      "chokepoint_count": 6,
+      "center_feature_score": 1.0
+    }
+  }
+}

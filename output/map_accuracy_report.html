@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Map Accuracy Report</title>
+  <style>
+    body { font-family: 'Malgun Gothic', Arial, sans-serif; margin: 32px; line-height: 1.55; color: #1f2933; }
+    img { max-width: 100%; border: 1px solid #cfd8dc; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+    th, td { border: 1px solid #cfd8dc; padding: 8px 10px; text-align: left; }
+    th { background: #edf2f7; }
+  </style>
+</head>
+<body>
+  <h1>Map Accuracy Report</h1>
+  <h2>원본 / 생성 / 차이 비교</h2>
+  <img src="file:///C:/Users/%EB%B0%95%EA%B8%88%EC%9E%90/OneDrive/%EB%AC%B8%EC%84%9C/New%20project/AoM_MapForge/output/generated_comparison.png" alt="comparison">
+  <h2>유사도 점수</h2>
+  <p>Overall: 0.987</p>
+  <table><tr><th>contour_similarity</th><td>1.0</td></tr><tr><th>water_similarity</th><td>0.963</td></tr><tr><th>forest_similarity</th><td>0.911</td></tr><tr><th>start_position_similarity</th><td>1.0</td></tr><tr><th>resource_similarity</th><td>0.99</td></tr><tr><th>chokepoint_similarity</th><td>1.0</td></tr><tr><th>structure_waterway_count</th><td>0.99</td></tr><tr><th>structure_bridge_count</th><td>1.0</td></tr><tr><th>structure_chokepoint_count</th><td>1.0</td></tr><tr><th>structure_symmetry</th><td>1.0</td></tr><tr><th>structure_central_hub</th><td>1.0</td></tr></table>
+  <h2>밸런스 검사</h2>
+  <pre>{
+  "mode": "1v1",
+  "players": [
+    {
+      "player": 1,
+      "gold_distance": 9.9,
+      "food_distance": 7.07,
+      "settlement_distance": 14.14,
+      "center_distance": 30.0,
+      "water_distance": 35.43,
+      "expansion_distance": 9.9
+    },
+    {
+      "player": 2,
+      "gold_distance": 9.9,
+      "food_distance": 7.81,
+      "settlement_distance": 15.81,
+      "center_distance": 30.0,
+      "water_distance": 35.43,
+      "expansion_distance": 9.9
+    }
+  ],
+  "warnings": [],
+  "corrections": [],
+  "score": 1.0
+}</pre>
+  <h2>자동 수정 내역</h2>
+  <ul><li>1v1 팀전 시작 위치 템플릿을 적용했습니다.</li><li>user_corrections.json의 시작 위치를 자동 분석보다 우선 반영했습니다.</li><li>수동 보정 데이터를 적용했습니다.</li><li>구조 분석 시작 위치를 플레이어 배치에 반영했습니다.</li><li>구조 분석 확장 지역을 정착지 후보로 반영했습니다.</li></ul>
+</body>
+</html>

@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-06-03 22:07:04",
+  "output_path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs",
+  "output_size": 545,
+  "output_modified_text": "2026-06-03 22:01:50",
+  "output_sha256": "59BD76FA96A47E5EED54CF3D7B43CD5332E777EFC473D5E0F9A8A28C4BD00232",
+  "game_root": "E:\\ststst\\steamapps\\common\\Age of Mythology",
+  "game_candidates": [
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\generated_map.xs",
+      "size": 8574,
+      "modified": 1780467096.8529172,
+      "modified_text": "2026-06-03 15:11:36",
+      "sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\version1.0\\generated_map.xs",
+      "size": 8574,
+      "modified": 1780467096.8562295,
+      "modified_text": "2026-06-03 15:11:36",
+      "sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\AoM_MapForge\\rm2\\version2.8\\generated_map.xs",
+      "size": 8574,
+      "modified": 1780467096.8574889,
+      "modified_text": "2026-06-03 15:11:36",
+      "sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\generated_map.xs",
+      "size": 8574,
+      "modified": 1780467096.8562295,
+      "modified_text": "2026-06-03 15:11:36",
+      "sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\rm2\\generated_map.xs",
+      "size": 8574,
+      "modified": 1780467096.8562295,
+      "modified_text": "2026-06-03 15:11:36",
+      "sha256": "14D861D42B9606AB646FCEF65AE3430A0E996BBE4163F261F50535B1FC2486BE",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\generated_map.xs",
+      "size": 11745,
+      "modified": 1780467422.2758064,
+      "modified_text": "2026-06-03 15:17:02",
+      "sha256": "09DA94DD2DAD2584BE50BB32A68AA8167C1942950A000B0FFFFFCE22769E31C7",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\version1.0\\generated_map.xs",
+      "size": 11745,
+      "modified": 1780467422.2789261,
+      "modified_text": "2026-06-03 15:17:02",
+      "sha256": "09DA94DD2DAD2584BE50BB32A68AA8167C1942950A000B0FFFFFCE22769E31C7",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\version2.8\\generated_map.xs",
+      "size": 11745,
+      "modified": 1780467422.2809799,
+      "modified_text": "2026-06-03 15:17:02",
+      "sha256": "09DA94DD2DAD2584BE50BB32A68AA8167C1942950A000B0FFFFFCE22769E31C7",
+      "same_as_output": false,
+      "first_different_byte": 0
+    },
+    {
+      "path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\rm2\\AoM_MapForge\\rm2\\generated_map.xs",
+      "size": 8571,
+      "modified": 1780466067.7712061,
+      "modified_text": "2026-06-03 14:54:27",
+      "sha256": "677DC5449408185B98BE4AC57733FEE0927DE9A8A055111A906BD2A201EBC403",
+      "same_as_output": false,
+      "first_different_byte": 0
+    }
+  ],
+  "all_generated_map_candidates_match_output": false,
+  "conclusion": "게임이 이전 버전 XS를 읽고 있음",
+  "test_minimal_install": {
+    "requested_name": "TEST_MINIMAL.xs",
+    "installed": false,
+    "reason": "실제 AoM:EE 폴더 쓰기 권한이 허용되지 않아 설치하지 못했습니다."
+  }
+}

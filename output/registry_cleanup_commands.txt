@@ -1,0 +1,48 @@
+# AoM MapForge duplicate map cleanup commands
+# Run this in an Administrator PowerShell window.
+$ModsRoot = 'E:\ststst\steamapps\common\Age of Mythology\mods'
+$Backup = 'C:\Users\박금자\OneDrive\문서\New project\AoM_MapForge\output\backups\20260604_005713_registry_cleanup'
+New-Item -ItemType Directory -Force -Path $Backup | Out-Null
+
+$LegacyTargets = @(
+  Join-Path $ModsRoot 'AoM_MapForge'
+)
+$NestedMods = Get-ChildItem -LiteralPath $ModsRoot -Directory -Recurse -Filter 'mods' -ErrorAction SilentlyContinue | Where-Object { $_.FullName -ne $ModsRoot }
+foreach ($Nested in $NestedMods) {
+  $LegacyTargets += $Nested.FullName
+}
+foreach ($Target in $LegacyTargets | Select-Object -Unique) {
+  if (Test-Path -LiteralPath $Target) {
+    $Rel = $Target.Substring($ModsRoot.Length).TrimStart('\')
+    $Dest = Join-Path (Join-Path $Backup 'quarantined') $Rel
+    New-Item -ItemType Directory -Force -Path (Split-Path $Dest) | Out-Null
+    Move-Item -LiteralPath $Target -Destination $Dest -Force
+    Write-Host "Quarantined duplicate MapForge path: $Target"
+  }
+}
+
+$FinalSetPath = Join-Path $ModsRoot 'AoM_MapForge_Final\rm2\version2.8\randommaps.set'
+New-Item -ItemType Directory -Force -Path (Split-Path $FinalSetPath) | Out-Null
+if (Test-Path -LiteralPath $FinalSetPath) {
+  $Rel = $FinalSetPath.Substring($ModsRoot.Length).TrimStart('\')
+  $Dest = Join-Path $Backup $Rel
+  New-Item -ItemType Directory -Force -Path (Split-Path $Dest) | Out-Null
+  Copy-Item -LiteralPath $FinalSetPath -Destination $Dest -Force
+}
+@'
+<?xml version = "1.0" encoding = "UTF-8"?>
+<randomMaps displayName="AoMMF Generated" imagepath="ui\ui map random 256x256" helpText="AoM MapForge final generated map" cannotReplace="">
+  <map>generated_map</map>
+</randomMaps>
+
+'@ | Set-Content -LiteralPath $FinalSetPath -Encoding UTF8
+
+$Count = 0
+Get-ChildItem -LiteralPath $ModsRoot -Recurse -Filter 'randommaps.set' -ErrorAction SilentlyContinue | ForEach-Object {
+  $Text = Get-Content -LiteralPath $_.FullName -Raw -ErrorAction SilentlyContinue
+  if ($Text -match 'AoMMF|AoM MapForge|generated_map|TEST_') {
+    $Count += ([regex]::Matches($Text, '<map>')).Count
+  }
+}
+Write-Host "AoM MapForge active map registrations after cleanup: $Count"
+Write-Host "Backup folder: $Backup"

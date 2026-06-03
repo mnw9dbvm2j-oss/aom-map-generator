@@ -1,0 +1,13 @@
+{
+  "selected_variant": "Variant_A",
+  "package_root": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant\\AoM_MapForge",
+  "command_path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\selected_variant_install_commands.txt",
+  "installed_path": "E:\\ststst\\steamapps\\common\\Age of Mythology\\mods\\BalancedSymmetricalPlains\\mods\\AoM_MapForge\\rm2\\version2.8\\generated_map.xs",
+  "installed": true,
+  "direct_write_available": true,
+  "output_sha256": "E7DA1A293213D972B0019DFCD5AF09E0EEBB604D08AF34D3C59B62807AE8918B",
+  "installed_sha256": "E7DA1A293213D972B0019DFCD5AF09E0EEBB604D08AF34D3C59B62807AE8918B",
+  "same": true,
+  "errors": [],
+  "warnings": []
+}

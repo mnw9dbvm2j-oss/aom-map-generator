@@ -1,0 +1,4 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<randomMaps displayName="AoMMF Variant A" imagepath="ui\ui map random 256x256" helpText="AoM MapForge selected map" cannotReplace="">
+  <map>generated_map</map>
+</randomMaps>

@@ -1,0 +1,34 @@
+{
+  "overall_meta_score": 0.998,
+  "civilizations": [
+    {
+      "civilization": "Greek",
+      "early": 1.0,
+      "mid": 1.0,
+      "late": 1.0,
+      "notes": []
+    },
+    {
+      "civilization": "Egyptian",
+      "early": 1.0,
+      "mid": 1.0,
+      "late": 1.0,
+      "notes": []
+    },
+    {
+      "civilization": "Norse",
+      "early": 1.0,
+      "mid": 1.0,
+      "late": 0.981,
+      "notes": []
+    },
+    {
+      "civilization": "Atlantean",
+      "early": 1.0,
+      "mid": 1.0,
+      "late": 1.0,
+      "notes": []
+    }
+  ],
+  "balance_warnings": []
+}

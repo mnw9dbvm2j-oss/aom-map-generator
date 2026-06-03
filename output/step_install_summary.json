@@ -1,0 +1,89 @@
+{
+  "manual_root": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\manual_install\\AoM_MapForge",
+  "commands": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\install_commands.txt",
+  "output_files": {
+    "minimal": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\minimal_load_test.xs",
+    "gold": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_GOLD.xs",
+    "forest": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOREST.xs",
+    "food": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOOD.xs",
+    "settlement": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_SETTLEMENT.xs",
+    "safe": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\safe_generated_map.xs",
+    "generated": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs"
+  },
+  "debug": {
+    "minimal": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\minimal_load_test.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "gold": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_GOLD.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "forest": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOREST.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "food": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_FOOD.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "settlement": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\TEST_SETTLEMENT.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "safe": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\safe_generated_map.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    },
+    "generated": {
+      "path": "C:\\Users\\박금자\\OneDrive\\문서\\New project\\AoM_MapForge\\output\\generated_map.xs",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "risky_functions": [],
+      "risky_objects": [],
+      "risky_terrains": []
+    }
+  },
+  "installed_sha256": "59BD76FA96A47E5EED54CF3D7B43CD5332E777EFC473D5E0F9A8A28C4BD00232",
+  "output_sha256": "FBC2F1EAE65781363D3D68B852E517691F8C63DF31246DBEE95DAC5D67D1111D",
+  "same": false,
+  "test_minimal_exists": true,
+  "randommaps_has_generated": true,
+  "randommaps_has_test_minimal": true,
+  "cleanup_recommendations": [
+    "mods 폴더 안에 다시 mods 폴더가 있습니다. 해당 중첩 모드는 백업 후 비활성화하거나 정리하세요.",
+    "generated_map.xs가 여러 위치에 있습니다. AoM_MapForge 단일 모드 경로만 남기는 것을 권장합니다.",
+    "generated_map 등록이 여러 randommaps.set에 있습니다. 활성 모드 우선순위 충돌 가능성이 있습니다."
+  ]
+}

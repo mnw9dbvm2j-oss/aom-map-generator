@@ -1,0 +1,38 @@
+{
+  "map_name": "sample_map",
+  "players": 2,
+  "player_starts": [
+    {
+      "player": 1,
+      "x": 20,
+      "y": 50
+    },
+    {
+      "player": 2,
+      "x": 80,
+      "y": 50
+    }
+  ],
+  "terrain": [
+    {
+      "name": "main land",
+      "x": 50,
+      "y": 50,
+      "radius": 48,
+      "kind": "land",
+      "notes": "기본 평지"
+    }
+  ],
+  "water": [],
+  "forests": [],
+  "gold_mines": [],
+  "animals": [],
+  "settlements": [],
+  "relics": [],
+  "chokepoints": [],
+  "design_notes": [
+    "양 진영이 공평함",
+    "중앙 금광은 위험하지만 보상이 큼"
+  ],
+  "balance_rules": []
+}

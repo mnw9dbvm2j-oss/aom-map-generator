@@ -1,0 +1,242 @@
+{
+  "starts": [
+    {
+      "kind": "start",
+      "name": "player 1",
+      "x": 20,
+      "y": 50,
+      "radius": 5.0,
+      "confidence": 0.8,
+      "source": "map_data",
+      "notes": ""
+    },
+    {
+      "kind": "start",
+      "name": "player 2",
+      "x": 80,
+      "y": 50,
+      "radius": 5.0,
+      "confidence": 0.8,
+      "source": "map_data",
+      "notes": ""
+    }
+  ],
+  "central_hubs": [
+    {
+      "kind": "central_hub",
+      "name": "central strongpoint",
+      "x": 50.0,
+      "y": 50.0,
+      "radius": 10.0,
+      "confidence": 0.7,
+      "source": "intent",
+      "notes": "중앙 거점"
+    }
+  ],
+  "waterways": [
+    {
+      "kind": "waterway",
+      "name": "north pond",
+      "x": 50,
+      "y": 8,
+      "radius": 7,
+      "confidence": 0.75,
+      "source": "map_data",
+      "notes": "북쪽 작은 물"
+    },
+    {
+      "kind": "waterway",
+      "name": "south pond",
+      "x": 50,
+      "y": 92,
+      "radius": 7,
+      "confidence": 0.75,
+      "source": "map_data",
+      "notes": "남쪽 작은 물"
+    },
+    {
+      "kind": "waterway",
+      "name": "manual water",
+      "x": 50,
+      "y": 20,
+      "radius": 7,
+      "confidence": 0.75,
+      "source": "map_data",
+      "notes": ""
+    }
+  ],
+  "bridges": [
+    {
+      "kind": "bridge",
+      "name": "bridge 1",
+      "x": 35.0,
+      "y": 50.0,
+      "radius": 4.0,
+      "confidence": 0.65,
+      "source": "intent",
+      "notes": "다리 연결"
+    },
+    {
+      "kind": "bridge",
+      "name": "bridge 2",
+      "x": 65.0,
+      "y": 50.0,
+      "radius": 4.0,
+      "confidence": 0.65,
+      "source": "intent",
+      "notes": "다리 연결"
+    },
+    {
+      "kind": "bridge",
+      "name": "bridge 3",
+      "x": 50.0,
+      "y": 35.0,
+      "radius": 4.0,
+      "confidence": 0.65,
+      "source": "intent",
+      "notes": "다리 연결"
+    },
+    {
+      "kind": "bridge",
+      "name": "bridge 4",
+      "x": 50.0,
+      "y": 65.0,
+      "radius": 4.0,
+      "confidence": 0.65,
+      "source": "intent",
+      "notes": "다리 연결"
+    }
+  ],
+  "mountain_ranges": [
+    {
+      "kind": "mountain_range",
+      "name": "northern ridge",
+      "x": 50.0,
+      "y": 18.0,
+      "radius": 16.0,
+      "confidence": 0.6,
+      "source": "intent",
+      "notes": "북쪽 방어 산맥"
+    }
+  ],
+  "chokepoints": [
+    {
+      "kind": "chokepoint",
+      "name": "bridge 1",
+      "x": 35.0,
+      "y": 50.0,
+      "radius": 5.0,
+      "confidence": 0.65,
+      "source": "bridge",
+      "notes": "다리 병목"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "bridge 2",
+      "x": 65.0,
+      "y": 50.0,
+      "radius": 5.0,
+      "confidence": 0.65,
+      "source": "bridge",
+      "notes": "다리 병목"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "bridge 3",
+      "x": 50.0,
+      "y": 35.0,
+      "radius": 5.0,
+      "confidence": 0.65,
+      "source": "bridge",
+      "notes": "다리 병목"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "bridge 4",
+      "x": 50.0,
+      "y": 65.0,
+      "radius": 5.0,
+      "confidence": 0.65,
+      "source": "bridge",
+      "notes": "다리 병목"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "middle north pass",
+      "x": 50,
+      "y": 38,
+      "radius": 5,
+      "confidence": 0.7,
+      "source": "map_data",
+      "notes": "중앙 북쪽 통로"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "middle south pass",
+      "x": 50,
+      "y": 62,
+      "radius": 5,
+      "confidence": 0.7,
+      "source": "map_data",
+      "notes": "중앙 남쪽 통로"
+    },
+    {
+      "kind": "chokepoint",
+      "name": "manual choke",
+      "x": 50,
+      "y": 50,
+      "radius": 5,
+      "confidence": 0.7,
+      "source": "map_data",
+      "notes": ""
+    },
+    {
+      "kind": "chokepoint",
+      "name": "manual center contest",
+      "x": 50,
+      "y": 50,
+      "radius": 8,
+      "confidence": 0.7,
+      "source": "map_data",
+      "notes": "수동 중앙 교전 지역"
+    }
+  ],
+  "battle_zones": [
+    {
+      "kind": "battle_zone",
+      "name": "main battle zone",
+      "x": 50.0,
+      "y": 50.0,
+      "radius": 14.0,
+      "confidence": 0.7,
+      "source": "intent",
+      "notes": "주요 교전 지역"
+    }
+  ],
+  "expansions": [
+    {
+      "kind": "expansion",
+      "name": "player 1 expansion",
+      "x": 30.0,
+      "y": 60.0,
+      "radius": 6.0,
+      "confidence": 0.65,
+      "source": "derived",
+      "notes": ""
+    },
+    {
+      "kind": "expansion",
+      "name": "player 2 expansion",
+      "x": 70.0,
+      "y": 60.0,
+      "radius": 6.0,
+      "confidence": 0.65,
+      "source": "derived",
+      "notes": ""
+    }
+  ],
+  "symmetry": "left_right",
+  "notes": [
+    "색상 면적보다 시작점, 중앙축, 수로, 다리, 병목, 확장 위치를 우선 해석했습니다."
+  ]
+}

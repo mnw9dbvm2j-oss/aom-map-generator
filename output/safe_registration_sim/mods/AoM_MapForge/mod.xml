@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod>
+  <name>AoM_MapForge</name>
+  <displayName>AoM MapForge Generated Map</displayName>
+  <version>1.0.0</version>
+  <author>AoM MapForge</author>
+  <description>Generated map installed from XS file.</description>
+  <type>Random Map</type>
+</mod>
